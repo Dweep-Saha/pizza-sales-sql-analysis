@@ -39,3 +39,26 @@ pizza-sales-sql-analysis/
 │
 ├── Questions.txt             # Analysis questions list
 └── README.md                 # Project documentation
+
+```
+
+---
+
+## 🔍 Key Business Questions Solved
+This project addresses 13 critical business questions categorized across basic, intermediate, and advanced levels:
+
+1. **Revenue & Order Metrics:** Calculated total revenue generated, total orders placed, and average order value.
+2. **Product Performance:** Identified the highest-priced pizza and top-selling pizza sizes/categories.
+3. **Category Breakdown:** Analyzed total quantities sold across different pizza categories.
+4. **Time-Based Trends:** Evaluated hourly distribution of orders to pinpoint peak operational hours.
+5. **Top & Bottom Performers:** Ranked the top 5 and bottom 5 pizzas based on revenue and quantity sold.
+
+---
+
+## 🚀 How to Run the Scripts
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Dweep-Saha/pizza-sales-sql-analysis.git
+   ```
+2. **Setup Database:** Import the CSV files inside the `datasets/` directory into Microsoft SQL Server.
+3. **Execute Queries:** Open and run the `.sql` files in the `queries/` folder sequentially using SSMS.
